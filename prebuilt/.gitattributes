@@ -1,0 +1,3 @@
+# Built files served with jsDelivr (cdn.jsdelivr.net/gh/...): store them as regular git
+# blobs, not Git LFS pointers.
+* !filter !diff !merge
