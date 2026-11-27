@@ -1,6 +1,6 @@
 # Prebuilt XRExtras and XR8 engine for testing A-Frame 1.8 support
 
-Built from the `feat/aframe-1-8-0` branch (commit dc4d0a2), to test the A-Frame example projects before
+Built from the `feat/aframe-1-8-0` branch (commit eb4fcd8), to test the A-Frame example projects before
 XRExtras 2 and a new engine are released. Served with jsDelivr, for example:
 
 - `https://cdn.jsdelivr.net/gh/vincentfretin/8thwall@<commit>/prebuilt/xrextras/xrextras.js`
